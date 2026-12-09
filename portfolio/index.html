@@ -1,283 +1,148 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CAD Portfolio - GCode Supply</title>
-    <link rel="stylesheet" href="../css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Kurt Moorman — Rhino 3D & Set Design</title>
+  <meta name="description" content="Kurt Moorman: Rhino 3D and Grasshopper CAD, shop drawings, CNC files, and set design for TV, theatre, retail, and events. 14+ years in the set building industry.">
+  <link rel="stylesheet" href="styles.css?v=18">
 </head>
 <body>
-    <a href="#main-content" class="skip-link">Skip to content</a>
-    <!-- Full-Page G-Code Background -->
-    <div class="gcode-background-global">
-        <div class="gcode-line">G1 X58.454 Y56.65 E.08308</div>
-        <div class="gcode-line">G1 X60.079 Y55.101 E.14777</div>
-        <div class="gcode-line">G1 X62.819 Y52.71 E.23942</div>
-        <div class="gcode-line">G1 X65.692 Y50.477 E.23955</div>
-        <div class="gcode-line">G1 X68.798 Y48.312 E.24927</div>
-        <div class="gcode-line">G1 X69.852 Y47.619 E.08307</div>
-        <div class="gcode-line">G1 X71.901 Y46.324 E.15956</div>
-        <div class="gcode-line">G1 X74.902 Y44.606 E.22763</div>
-        <div class="gcode-line">G1 X78.156 Y42.977 E.23957</div>
-        <div class="gcode-line">G1 X81.624 Y41.459 E.24927</div>
-        <div class="gcode-line">G1 X82.794 Y40.985 E.08309</div>
-        <div class="gcode-line">G1 X84.888 Y40.176 E.14777</div>
-        <div class="gcode-line">G1 X88.334 Y39.015 E.23941</div>
-        <div class="gcode-line">G1 X91.843 Y38.052 E.23956</div>
-        <div class="gcode-line">G1 X95.541 Y37.24 E.24927</div>
-        <div class="gcode-line">G1 X96.781 Y37.004 E.08307</div>
-        <div class="gcode-line">G1 X98.992 Y36.618 E.14778</div>
-        <div class="gcode-line">G1 X102.599 Y36.152 E.23942</div>
-        <div class="gcode-line">G1 X106.228 Y35.892 E.23956</div>
-        <div class="gcode-line">G1 X109.874 Y35.819 E.24005</div>
-        <div class="gcode-line">G1 X111.201 Y35.826 E.0874</div>
-        <div class="gcode-line">G1 X113.698 Y35.889 E.16445</div>
-        <div class="gcode-line">G1 X117.148 Y36.127 E.22763</div>
-        <div class="gcode-line">G1 X120.759 Y36.58 E.23957</div>
-        <div class="gcode-line">G1 X124.486 Y37.246 E.24927</div>
-        <div class="gcode-line">G1 X125.722 Y37.501 E.08307</div>
-        <div class="gcode-line">G1 X127.912 Y37.992 E.14778</div>
-        <div class="gcode-line">G1 X131.422 Y38.941 E.23942</div>
-        <div class="gcode-line">G1 X134.875 Y40.09 E.23956</div>
-        <div class="gcode-line">G1 X138.401 Y41.47 E.24927</div>
-        <div class="gcode-line">G1 X139.563 Y41.961 E.08307</div>
-        <div class="gcode-line">G1 X141.616 Y42.87 E.14778</div>
-        <div class="gcode-line">G1 X144.874 Y44.486 E.23942</div>
-        <div class="gcode-line">G1 X148.036 Y46.286 E.23956</div>
-        <div class="gcode-line">G1 X151.225 Y48.327 E.24927</div>
-        <div class="gcode-line">G1 X152.269 Y49.036 E.08306</div>
-        <div class="gcode-line">G1 X154.249 Y50.433 E.15957</div>
-        <div class="gcode-line">G1 X156.985 Y52.548 E.22764</div>
-        <div class="gcode-line">G1 X159.735 Y54.931 E.23957</div>
-        <div class="gcode-line">G1 X162.465 Y57.555 E.24927</div>
-        <div class="gcode-line">G1 X163.35 Y58.454 E.08307</div>
-        <div class="gcode-line">G1 X164.899 Y60.079 E.14778</div>
-        <div class="gcode-line">G1 X167.29 Y62.819 E.23942</div>
-        <div class="gcode-line">G1 X169.523 Y65.692 E.23956</div>
-        <div class="gcode-line">G1 X171.688 Y68.798 E.24927</div>
-        <div class="gcode-line">G1 X172.381 Y69.852 E.08305</div>
-        <div class="gcode-line">G1 X173.676 Y71.901 E.15957</div>
-        <div class="gcode-line">G1 X175.394 Y74.902 E.22763</div>
-        <div class="gcode-line">G1 X177.023 Y78.156 E.23957</div>
-        <div class="gcode-line">G1 X178.541 Y81.624 E.24927</div>
-        <div class="gcode-line">G1 X179.015 Y82.794 E.08307</div>
-        <div class="gcode-line">G1 X179.885 Y85.056 E.15957</div>
-        <div class="gcode-line">G1 X180.985 Y88.334 E.22763</div>
-        <div class="gcode-line">G1 X181.948 Y91.843 E.23957</div>
-        <div class="gcode-line">G1 X182.76 Y95.541 E.24928</div>
-        <div class="gcode-line">G1 X182.996 Y96.781 E.08307</div>
-        <div class="gcode-line">G1 X183.409 Y99.171 E.15966</div>
-        <div class="gcode-line">G1 X183.848 Y102.604 E.22791</div>
-        <div class="gcode-line">G1 X184.108 Y106.245 E.24028</div>
-        <div class="gcode-line">G1 X184.183 Y110.037 E.2497</div>
-        <div class="gcode-line">G1 X184.173 Y111.295 E.08283</div>
-        <div class="gcode-line">G1 X184.12 Y113.536 E.14758</div>
-        <div class="gcode-line">G1 X183.873 Y117.154 E.23875</div>
-        <div class="gcode-line">G1 X183.42 Y120.759 E.23922</div>
-        <div class="gcode-line">G1 X182.754 Y124.486 E.2492</div>
-        <div class="gcode-line">G1 X182.499 Y125.721 E.08305</div>
-        <div class="gcode-line">G1 X181.966 Y128.086 E.15958</div>
-        <div class="gcode-line">G1 X181.059 Y131.422 E.22764</div>
-        <div class="gcode-line">G1 X179.91 Y134.875 E.23958</div>
-        <div class="gcode-line">G1 X178.53 Y138.401 E.24927</div>
-        <div class="gcode-line">G1 X178.039 Y139.563 E.08305</div>
-        <div class="gcode-line">G1 X177.055 Y141.778 E.15957</div>
-        <div class="gcode-line">G1 X175.514 Y144.873 E.22764</div>
-        <div class="gcode-line">G1 X173.714 Y148.036 E.23957</div>
-        <div class="gcode-line">G1 X171.673 Y151.225 E.24927</div>
-        <div class="gcode-line">G1 X170.964 Y152.269 E.08305</div>
-        <div class="gcode-line">G1 X169.567 Y154.249 E.15958</div>
-        <div class="gcode-line">G1 X167.452 Y156.985 E.22763</div>
-        <div class="gcode-line">G1 X165.069 Y159.735 E.23957</div>
-        <div class="gcode-line">G1 X162.445 Y162.465 E.24927</div>
-        <div class="gcode-line">G1 X161.546 Y163.35 E.08305</div>
-        <div class="gcode-line">G1 X159.79 Y165.02 E.15958</div>
-        <div class="gcode-line">G1 X157.182 Y167.29 E.22764</div>
-        <div class="gcode-line">G1 X154.308 Y169.523 E.23957</div>
-        <div class="gcode-line">G1 X151.202 Y171.688 E.24927</div>
-        <div class="gcode-line">G1 X150.148 Y172.381 E.08306</div>
-        <div class="gcode-line">G1 X148.099 Y173.676 E.15957</div>
-        <div class="gcode-line">G1 X145.098 Y175.394 E.22763</div>
-        <div class="gcode-line">G1 X141.845 Y177.023 E.23957</div>
-        <div class="gcode-line">G1 X138.376 Y178.541 E.24927</div>
-        <div class="gcode-line">G1 X137.206 Y179.015 E.08306</div>
-        <div class="gcode-line">G1 X134.944 Y179.885 E.15957</div>
-        <div class="gcode-line">G1 X131.666 Y180.985 E.22763</div>
-        <div class="gcode-line">G1 X128.157 Y181.948 E.23957</div>
-        <div class="gcode-line">G1 X124.459 Y182.76 E.24927</div>
-        <div class="gcode-line">G1 X123.219 Y182.996 E.08307</div>
-        <div class="gcode-line">G1 X121.008 Y183.382 E.14778</div>
-        <div class="gcode-line">G1 X117.401 Y183.848 E.23942</div>
-        <div class="gcode-line">G1 X113.772 Y184.108 E.23956</div>
-        <div class="gcode-line">G1 X110.126 Y184.181 E.24005</div>
-        <div class="gcode-line">G1 X108.799 Y184.174 E.0874</div>
-        <div class="gcode-line">G1 X106.302 Y184.111 E.16445</div>
-        <div class="gcode-line">G1 X102.852 Y183.873 E.22763</div>
-        <div class="gcode-line">G1 X99.241 Y183.42 E.23957</div>
-        <div class="gcode-line">G1 X95.514 Y182.754 E.24927</div>
-        <div class="gcode-line">G1 X94.278 Y182.499 E.08307</div>
-        <div class="gcode-line">G1 X92.088 Y182.008 E.14778</div>
-        <div class="gcode-line">G1 X88.578 Y181.059 E.23942</div>
-        <div class="gcode-line">G1 X85.125 Y179.91 E.23956</div>
-        <div class="gcode-line">G1 X81.599 Y178.53 E.24927</div>
-        <div class="gcode-line">G1 X80.437 Y178.039 E.08307</div>
-        <div class="gcode-line">G1 X78.384 Y177.13 E.14778</div>
-        <div class="gcode-line">G1 X75.126 Y175.514 E.23942</div>
-        <div class="gcode-line">G1 X71.964 Y173.714 E.23956</div>
-        <div class="gcode-line">G1 X68.775 Y171.673 E.24927</div>
-        <div class="gcode-line">G1 X67.731 Y170.964 E.08306</div>
-        <div class="gcode-line">G1 X65.751 Y169.567 E.15957</div>
-        <div class="gcode-line">G1 X63.015 Y167.452 E.22763</div>
-        <div class="gcode-line">G1 X60.265 Y165.069 E.23957</div>
-        <div class="gcode-line">G1 X57.535 Y162.445 E.24927</div>
-        <div class="gcode-line">G1 X56.65 Y161.546 E.08307</div>
-        <div class="gcode-line">G1 X55.101 Y159.921 E.14778</div>
-        <div class="gcode-line">G1 X52.71 Y157.181 E.23942</div>
-        <div class="gcode-line">G1 X50.477 Y154.308 E.23956</div>
-        <div class="gcode-line">G1 X48.312 Y151.202 E.24927</div>
-        <div class="gcode-line">G1 X47.619 Y150.148 E.08306</div>
-        <div class="gcode-line">G1 X46.324 Y148.099 E.15957</div>
-        <div class="gcode-line">G1 X44.606 Y145.098 E.22763</div>
-        <div class="gcode-line">G1 X42.977 Y141.844 E.23957</div>
-        <div class="gcode-line">G1 X41.459 Y138.376 E.24927</div>
-        <div class="gcode-line">G1 X40.985 Y137.206 E.08307</div>
-        <div class="gcode-line">G1 X40.115 Y134.944 E.15957</div>
-        <div class="gcode-line">G1 X39.015 Y131.666 E.22763</div>
-        <div class="gcode-line">G1 X38.052 Y128.157 E.23957</div>
-        <div class="gcode-line">G1 X37.24 Y124.459 E.24927</div>
-        <div class="gcode-line">G1 X37.004 Y123.219 E.08308</div>
-        <div class="gcode-line">G1 X36.618 Y121.008 E.14778</div>
-        <div class="gcode-line">G1 X36.152 Y117.401 E.23942</div>
-        <div class="gcode-line">G1 X35.892 Y113.772 E.23956</div>
-        <div class="gcode-line">G1 X35.819 Y110.126 E.24005</div>
-        <div class="gcode-line">G1 X35.826 Y108.799 E.0874</div>
-        <div class="gcode-line">G1 X35.889 Y106.302 E.16445</div>
-        <div class="gcode-line">G1 X36.127 Y102.852 E.22763</div>
-        <div class="gcode-line">G1 X36.58 Y99.241 E.23957</div>
-        <div class="gcode-line">G1 X37.246 Y95.514 E.24927</div>
-        <div class="gcode-line">G1 X37.501 Y94.278 E.08307</div>
-        <div class="gcode-line">G1 X37.992 Y92.088 E.14778</div>
-        <div class="gcode-line">G1 X38.941 Y88.578 E.23942</div>
-        <div class="gcode-line">G1 X40.09 Y85.125 E.23956</div>
-        <div class="gcode-line">G1 X41.47 Y81.599 E.24927</div>
-        <div class="gcode-line">G1 X41.961 Y80.437 E.08307</div>
-        <div class="gcode-line">G1 X42.87 Y78.384 E.14778</div>
-        <div class="gcode-line">G1 X44.486 Y75.126 E.23942</div>
-        <div class="gcode-line">G1 X46.286 Y71.964 E.23956</div>
-        <div class="gcode-line">G1 X48.327 Y68.775 E.24927</div>
-        <div class="gcode-line">G1 X49.036 Y67.731 E.08306</div>
-        <div class="gcode-line">G1 X50.433 Y65.751 E.15957</div>
-        <div class="gcode-line">G1 X52.548 Y63.015 E.22764</div>
-        <div class="gcode-line">G1 X54.931 Y60.265 E.23957</div>
-        <div class="gcode-line">G1 X57.555 Y57.535 E.24927</div>
-        <div class="gcode-line">G1 X58.454 Y56.65 E.08307</div>
-    </div>
-    
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container nav-container">
-            <a href="../index.html" class="logo">GCode Supply</a>
-            <ul class="nav-menu">
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="../services.html">Services</a></li>
-                <li><a href="../gallery.html">Gallery</a></li>
-                <li><a href="../contact.html">Contact</a></li>
-                <li><a href="index.html" class="active">CAD Portfolio</a></li>
-            </ul>
-            <div class="nav-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
+  <a class="skip" href="#work">Skip to work</a>
+
+  <header class="site-head">
+    <a class="brand" href="#top">KM<span>.</span></a>
+    <nav aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#profiles">Profiles</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <main id="main-content">
+  </header>
 
-    <!-- Hero Section -->
-    <section class="hero-small">
-        <div class="container">
-            <h1>CAD Portfolio</h1>
-            <p>2D & 3D CADD Services - Set Design & Construction</p>
+  <main id="top">
+    <section class="hero reveal">
+      <div class="hero-copy">
+        <p class="eyebrow">Rhino 3D · Grasshopper · Fabrication</p>
+        <h1>Designed in Rhino.<br>Built in the shop.</h1>
+        <p class="lede">14+ years of set building — network TV, theatre, fashion, retail, trade shows, pop-ups, and events. CAD, shop drawings, CNC files, and renders that come back as real objects.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#work">See the work</a>
+          <a class="btn ghost" href="https://www.upwork.com/freelancers/~01acfa6faf9a251780" rel="noopener">Upwork profile</a>
         </div>
+        <ul class="proof">
+          <li><strong>14+</strong> years set building</li>
+          <li><strong>42</strong> projects documented here</li>
+          <li><strong>Disney · FOX Sports · Cadillac · Grey Goose</strong> builds</li>
+        </ul>
+      </div>
+      <figure class="hero-media">
+        <img src="assets/fswc.jpg" alt="FOX Sports World Cup knee wall set render" width="1632" height="902" fetchpriority="high">
+        <figcaption>FOX Sports World Cup — knee wall set, CAD to CNC package.</figcaption>
+      </figure>
     </section>
 
-    <!-- Portfolio Navigation -->
-    <section class="portfolio-nav">
-        <div class="container">
-            <nav class="portfolio-menu">
-                <a href="index.html" class="active">About</a>
-                <a href="recent-projects.html">Past Projects</a>
-                <a href="animations.html">Animations</a>
-                <a href="cad-contact.html">Contact</a>
-            </nav>
-        </div>
+    <section id="profiles" class="profiles reveal">
+      <h2 class="section-title">Two profiles, one standard</h2>
+      <p class="section-sub">Same designer, two ways to hire him: full set and experiential design, or Rhino-specific CAD work.</p>
+      <div class="profile-grid">
+        <article class="profile">
+          <p class="tag">Profile one</p>
+          <h3>Exhibition &amp; Set Designer</h3>
+          <p>Trade show booths, pop-up shops, retail displays, and event sets — designed for the build, not just the render. 14+ years inside the fabrication shops that build them.</p>
+          <ul>
+            <li>Concept sketches and 3D renders</li>
+            <li>Construction and shop drawings</li>
+            <li>CNC-ready files and cut lists</li>
+            <li>Assembly logic: hardware, seams, rigging</li>
+          </ul>
+          <p class="rate">$65/hr · US-based, Eastern time</p>
+        </article>
+        <article class="profile">
+          <p class="tag">Profile two</p>
+          <h3>Rhino 3D &amp; Grasshopper Designer</h3>
+          <p>Surface modeling, Sub-D, and parametric systems in Rhino — turned into machinable files, shop drawings, and renders. The model you approve is the model that gets cut, milled, printed, and installed.</p>
+          <ul>
+            <li>Rhino / Grasshopper modeling, drafting and script writing</li>
+            <li>CNC files, flat patterns, toolpaths</li>
+            <li>Shop and assembly drawings</li>
+            <li>Photoreal renders and animations</li>
+          </ul>
+          <p class="rate">$65/hr · US-based, Eastern time</p>
+        </article>
+      </div>
     </section>
 
-    <!-- Content -->
-    <section class="portfolio-content">
-        <div class="container">
-            <article>
-                <div class="portfolio-body">
-                    <div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:calc( 0.5 * var(--wp--style--root--padding-right, var(--wp--custom--gap--horizontal)));padding-right:var(--wp--style--root--padding-right, var(--wp--custom--gap--horizontal));padding-bottom:calc( 0.5 * var(--wp--style--root--padding-right, var(--wp--custom--gap--horizontal)));padding-left:var(--wp--style--root--padding-left, var(--wp--custom--gap--horizontal))">
-<div style="height:calc( 0.25 * var(--wp--style--root--padding-right, var(--wp--custom--gap--horizontal)))" aria-hidden="true" class="wp-block-spacer"></div>
+    <section id="work" class="work reveal">
+      <h2 class="section-title">Selected builds</h2>
+      <p class="section-sub">CAD, drawings, and renders for real productions — filter by discipline, open any project for the full story.</p>
 
-<div class="wp-block-columns alignwide">
-<div class="wp-block-column" style="flex-basis:50%">
-<h3 class="wp-block-heading has-medium-font-size">SERVICES</h3>
+      <search aria-label="Filter projects">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="chip" type="button" data-filter="tv" aria-pressed="false">TV</button>
+        <button class="chip" type="button" data-filter="theatre" aria-pressed="false">Theatre</button>
+        <button class="chip" type="button" data-filter="retail" aria-pressed="false">Retail</button>
+        <button class="chip" type="button" data-filter="events" aria-pressed="false">Events</button>
+        <button class="chip" type="button" data-filter="product" aria-pressed="false">Product</button>
+      </search>
+      <p class="count" id="count" role="status">loading…</p>
 
-<p></p>
-
-<figure class="wp-block-image size-large is-resized"><img src="../images/portfolio/project-images/showcase/fswc-kw-dwg-3dnc.png" alt="" class="wp-image-762" style="aspect-ratio:1.500000041165799;width:216px;height:auto" /></figure>
-</div>
-
-<div class="wp-block-column" style="flex-basis:50%">
-<p>2D & 3D CADD services, specializing in set design/construction. rhino3d for all modeling, drafting, cnc layout, shop drawings/technical drawings and some rendering. complex rendering done with d5 render.</p>
-
-<p></p>
-</div>
-</div>
-
-<div style="height:calc( 0.25 * var(--wp--style--root--padding-right, var(--wp--custom--gap--horizontal)))" aria-hidden="true" class="wp-block-spacer"></div>
-</div>
-
-<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:calc( 0.5 * var(--wp--style--root--padding-right, var(--wp--custom--gap--horizontal)));padding-right:var(--wp--style--root--padding-right, var(--wp--custom--gap--horizontal));padding-bottom:calc( 0.5 * var(--wp--style--root--padding-right, var(--wp--custom--gap--horizontal)));padding-left:var(--wp--style--root--padding-left, var(--wp--custom--gap--horizontal))">
-<div style="height:calc( 0.25 * var(--wp--style--root--padding-right, var(--wp--custom--gap--horizontal)))" aria-hidden="true" class="wp-block-spacer"></div>
-
-<div class="wp-block-columns alignwide">
-<div class="wp-block-column">
-<h3 class="wp-block-heading has-medium-font-size">MY Story</h3>
-
-<p>over 14 years in the set building industry, including network tv, theater, fashion, trade show, retail and events, as well as many years of experience with cnc milling, 3d printing and laser cutting & engraving.</p>
-
-<div style="height:calc( 0.25 * var(--wp--style--root--padding-right, var(--wp--custom--gap--horizontal)))" aria-hidden="true" class="wp-block-spacer"></div>
-
-<div class="wp-block-jetpack-tiled-gallery aligncenter is-style-rectangular"><div class=""><div class="tiled-gallery__gallery"><div class="tiled-gallery__row"><div class="tiled-gallery__col" style="flex-basis:58.42031%"><figure class="tiled-gallery__item"><img alt="" data-height="798" data-id="84" data-link="https://gcode.supply/snag_720172f9/" data-url="../images/portfolio/project-images/showcase/snag_720172f9.png" data-width="1395" src="../images/portfolio/project-images/showcase/snag_720172f9.png" /></figure></div><div class="tiled-gallery__col" style="flex-basis:41.57969%"><figure class="tiled-gallery__item"><img alt="" data-height="748" data-id="103" data-link="https://gcode.supply/snag_729a2cff/" data-url="../images/portfolio/project-images/showcase/snag_729a2cff.png" data-width="927" src="../images/portfolio/project-images/showcase/snag_729a2cff.png" /></figure></div></div><div class="tiled-gallery__row"><div class="tiled-gallery__col" style="flex-basis:34.47339%"><figure class="tiled-gallery__item"><img alt="" data-height="686" data-id="102" data-link="https://gcode.supply/snag_729a2ce0/" data-url="../images/portfolio/project-images/showcase/snag_729a2ce0.png" data-width="1108" src="../images/portfolio/project-images/showcase/snag_729a2ce0.png" /></figure><figure class="tiled-gallery__item"><img alt="" data-height="397" data-id="101" data-link="https://gcode.supply/snag_729a2cd0/" data-url="../images/portfolio/project-images/showcase/snag_729a2cd0.png" data-width="563" src="../images/portfolio/project-images/showcase/snag_729a2cd0.png" /></figure></div><div class="tiled-gallery__col" style="flex-basis:65.52661%"><figure class="tiled-gallery__item"><img alt="" data-height="495" data-id="100" data-link="https://gcode.supply/snag_729a2cb1/" data-url="../images/portfolio/project-images/showcase/snag_729a2cb1.png" data-width="698" src="../images/portfolio/project-images/showcase/snag_729a2cb1.png" /></figure></div></div><div class="tiled-gallery__row"><div class="tiled-gallery__col" style="flex-basis:64.62317%"><figure class="tiled-gallery__item"><img alt="" data-height="748" data-id="99" data-link="https://gcode.supply/snag_729a2c92/" data-url="../images/portfolio/project-images/showcase/snag_729a2c92.png" data-width="927" src="../images/portfolio/project-images/showcase/snag_729a2c92.png" /></figure></div><div class="tiled-gallery__col" style="flex-basis:35.37683%"><figure class="tiled-gallery__item"><img alt="" data-height="560" data-id="98" data-link="https://gcode.supply/snag_729a2c72/" data-url="../images/portfolio/project-images/showcase/snag_729a2c72.png" data-width="871" src="../images/portfolio/project-images/showcase/snag_729a2c72.png" /></figure><figure class="tiled-gallery__item"><img alt="" data-height="748" data-id="97" data-link="https://gcode.supply/snag_729a2c05/" data-url="../images/portfolio/project-images/showcase/snag_729a2c05.png" data-width="927" src="../images/portfolio/project-images/showcase/snag_729a2c05.png" /></figure></div></div><div class="tiled-gallery__row"><div class="tiled-gallery__col" style="flex-basis:30.67684%"><figure class="tiled-gallery__item"><img alt="" data-height="748" data-id="96" data-link="https://gcode.supply/snag_729a2b78/" data-url="../images/portfolio/project-images/showcase/snag_729a2b78.png" data-width="927" src="../images/portfolio/project-images/showcase/snag_729a2b78.png" /></figure></div><div class="tiled-gallery__col" style="flex-basis:34.66158%"><figure class="tiled-gallery__item"><img alt="" data-height="660" data-id="90" data-link="https://gcode.supply/soffit_solid/" data-url="../images/portfolio/project-images/showcase/soffit_solid.png" data-width="926" src="../images/portfolio/project-images/showcase/soffit_solid.png" /></figure></div><div class="tiled-gallery__col" style="flex-basis:34.66158%"><figure class="tiled-gallery__item"><img alt="" data-height="660" data-id="89" data-link="https://gcode.supply/soffit_explo/" data-url="../images/portfolio/project-images/showcase/soffit_explo.png" data-width="926" src="../images/portfolio/project-images/showcase/soffit_explo.png" /></figure></div></div></div></div></div>
-</div>
-
-<div class="wp-block-column">
-<figure class="wp-block-image size-full is-resized"><img src="../images/portfolio/project-images/showcase/soffit_solid.png" alt="" class="wp-image-90" style="aspect-ratio:1.3333333333333333;object-fit:cover;width:379px;height:auto" /></figure>
-
-<figure class="wp-block-image size-large is-resized"><img src="../images/portfolio/project-images/showcase/soffit_explo.png" alt="" class="wp-image-89" style="width:365px;height:auto" /></figure>
-</div>
-</div>
-
-<div style="height:calc( 0.25 * var(--wp--style--root--padding-right, var(--wp--custom--gap--horizontal)))" aria-hidden="true" class="wp-block-spacer"></div>
-</div>
-
-<p></p>
-                </div>
-            </article>
-        </div>
+      <div class="grid" id="grid"></div>
     </section>
 
-    <!-- Footer -->
-    </main>
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 GCode Supply. All rights reserved.</p>
-        </div>
-    </footer>
+    <section id="process" class="process reveal">
+      <h2 class="section-title">How a project moves</h2>
+      <ol>
+        <li>
+          <h3>Scope &amp; sketch</h3>
+          <p>Reference photos, dimensions, or a napkin sketch — we agree on deliverables and dates before modeling starts.</p>
+        </li>
+        <li>
+          <h3>Rhino model</h3>
+          <p>Surface-accurate geometry with fabrication in mind: wall thickness, seams, hardware, tolerances.</p>
+        </li>
+        <li>
+          <h3>Renders &amp; approvals</h3>
+          <p>Photoreal views and animations for sign-off. Milestone check-ins, no surprise geometry.</p>
+        </li>
+        <li>
+          <h3>Production files</h3>
+          <p>Shop drawings, assembly drawings, CNC files, flat patterns, and STEP/IGES/STL/DXF exports.</p>
+        </li>
+      </ol>
+    </section>
+  </main>
 
-    <script src="../js/main.js"></script>
+  <footer id="contact" class="site-foot">
+    <div>
+      <h2>Have a build that needs drawings?</h2>
+      <p>Send a drawing, a reference photo, or just an idea — I'll map the fastest path to a buildable result.</p>
+    </div>
+    <div>
+      <p><a class="big" href="mailto:kurt@rhino.training">kurt@rhino.training</a></p>
+      <p><a href="https://gcode.supply/portfolio" rel="noopener">gcode.supply/portfolio</a> · <a href="https://www.upwork.com/freelancers/~01acfa6faf9a251780" rel="noopener">Upwork</a></p>
+      <p>US-based · Eastern time</p>
+    </div>
+  </footer>
+
+  <dialog id="project-dialog" closedby="any" aria-labelledby="dlg-title">
+    <form method="dialog">
+      <button class="close" value="close" aria-label="Close project">×</button>
+    </form>
+    <h1 id="dlg-title">Project</h1>
+    <p class="dlg-meta" id="dlg-meta"></p>
+    <img id="dlg-main" src="assets/fswc.jpg" alt="" width="1632" height="902">
+    <p class="dlg-video" id="dlg-video" hidden><a id="dlg-video-link" href="#" rel="noopener" target="_blank">▶ Watch the build video</a></p>
+    <ul class="dlg-thumbs" id="dlg-thumbs"></ul>
+    <p class="dlg-desc" id="dlg-desc"></p>
+    <p class="dlg-goal" id="dlg-goal"></p>
+    <ul class="dlg-skills" id="dlg-skills"></ul>
+    <p class="dlg-note">Delivered as a contract technical designer for the fabrication shop that built it — the brand is the shop's client.</p>
+  </dialog>
+
+  <script src="data.js?v=59"></script>
+  <script src="gallery.js?v=59"></script>
+  <script src="app.js?v=59"></script>
 </body>
 </html>
