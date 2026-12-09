@@ -25,15 +25,7 @@ function openProject(p) {
     return li;
   }));
 
-  const setMain = (shot, index) => {
-    dlgMain.src = shot.img;
-    dlgMain.alt = shot.alt || p.title;
-    dlgMain.width = shot.w;
-    dlgMain.height = shot.h;
-    for (const b of dlgThumbs.children) {
-      b.setAttribute("aria-current", String(Number(b.dataset.index) === index));
-    }
-  };
+  const setViewer = () => setViewerShots(shots, p.title);
 
   const dlgVideo = document.getElementById("dlg-video");
   const dlgVideoLink = document.getElementById("dlg-video-link");
@@ -46,25 +38,7 @@ function openProject(p) {
     dlgVideoLink.removeAttribute("href");
   }
 
-  dlgThumbs.replaceChildren(...shots.map((shot, index) => {
-    const li = document.createElement("li");
-    const b = document.createElement("button");
-    b.type = "button";
-    b.dataset.index = String(index);
-    b.setAttribute("aria-label", `Image ${index + 1} of ${shots.length}`);
-    const img = document.createElement("img");
-    img.src = shot.img;
-    img.alt = "";
-    img.width = 92;
-    img.height = 70;
-    img.loading = "lazy";
-    b.appendChild(img);
-    b.addEventListener("click", () => setMain(shot, index));
-    li.appendChild(b);
-    return li;
-  }));
-  setMain(shots[0], 0);
-
+  setViewer();
   dialog.showModal();
 }
 
@@ -130,6 +104,59 @@ const dlgThumbs = document.getElementById("dlg-thumbs");
 
 const GALLERY_DATA = (typeof GALLERY !== "undefined") ? GALLERY : {};
 
+// ---- Shared dialog image viewer: arrows, arrow keys, thumbs, live status ----
+const dlgPrev = document.getElementById("dlg-prev");
+const dlgNext = document.getElementById("dlg-next");
+const dlgStatus = document.getElementById("dlg-status");
+let dlgShots = [];
+let dlgIndex = 0;
+let dlgProjectTitle = "";
+
+function showImage(index) {
+  if (!dlgShots.length) return;
+  dlgIndex = (index + dlgShots.length) % dlgShots.length; // loop end to end
+  const shot = dlgShots[dlgIndex];
+  dlgMain.src = shot.img;
+  dlgMain.alt = shot.alt || dlgProjectTitle;
+  dlgMain.width = shot.w;
+  dlgMain.height = shot.h;
+  for (const b of dlgThumbs.children) {
+    b.setAttribute("aria-current", String(Number(b.dataset.index) === dlgIndex));
+  }
+  dlgStatus.textContent = `Image ${dlgIndex + 1} of ${dlgShots.length}`;
+}
+
+function setViewerShots(shots, title) {
+  dlgShots = shots;
+  dlgProjectTitle = title;
+  dlgThumbs.replaceChildren(...shots.map((shot, index) => {
+    const li = document.createElement("li");
+    const b = document.createElement("button");
+    b.type = "button";
+    b.dataset.index = String(index);
+    b.setAttribute("aria-label", `Image ${index + 1} of ${shots.length}`);
+    const img = document.createElement("img");
+    img.src = shot.img;
+    img.alt = "";
+    img.width = 92;
+    img.height = 70;
+    img.loading = "lazy";
+    b.appendChild(img);
+    b.addEventListener("click", () => showImage(index));
+    li.appendChild(b);
+    return li;
+  }));
+  showImage(0);
+}
+
+dlgPrev.addEventListener("click", () => showImage(dlgIndex - 1));
+dlgNext.addEventListener("click", () => showImage(dlgIndex + 1));
+dialog.addEventListener("keydown", (e) => {
+  if (!dlgShots.length) return;
+  if (e.key === "ArrowLeft") { e.preventDefault(); showImage(dlgIndex - 1); }
+  else if (e.key === "ArrowRight") { e.preventDefault(); showImage(dlgIndex + 1); }
+});
+
 document.addEventListener("click", (event) => {
   const trigger = event.target.closest("[data-open]");
   if (!trigger) return;
@@ -159,25 +186,7 @@ document.addEventListener("click", (event) => {
     }
   };
 
-  dlgThumbs.replaceChildren(...shots.map((shot, index) => {
-    const li = document.createElement("li");
-    const b = document.createElement("button");
-    b.type = "button";
-    b.dataset.index = String(index);
-    b.setAttribute("aria-label", `Image ${index + 1} of ${shots.length}`);
-    const img = document.createElement("img");
-    img.src = shot.img;
-    img.alt = "";
-    img.width = 92;
-    img.height = 70;
-    img.loading = "lazy";
-    b.appendChild(img);
-    b.addEventListener("click", () => setMain(shot, index));
-    li.appendChild(b);
-    return li;
-  }));
-  setMain(shots[0], 0);
-
+  setViewerShots(shots, data.title);
   dialog.showModal();
 });
 
