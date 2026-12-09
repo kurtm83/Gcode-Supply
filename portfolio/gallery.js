@@ -1185,5 +1185,12 @@ const GALLERY = {
    "w": 1600,
    "h": 1053
   }
+ ],
+ "corsair": [
+  {
+   "img": "assets/gal/corsair-1.png",
+   "w": 3960,
+   "h": 2563
+  }
  ]
 };
