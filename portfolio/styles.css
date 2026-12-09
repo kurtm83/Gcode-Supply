@@ -1,36 +1,18 @@
-/* Kurt Moorman — portfolio. Tokens adapt light/dark via color-scheme. */
+/* gcode.supply portfolio — matches the main site's dark blue/gray theme. */
 :root {
-  --bg-light: #f5f1ea; --bg-dark: #14120e;
-  --ink-light: #201c15; --ink-dark: #f2ede3;
-  --muted-light: #6a6152; --muted-dark: #a99e8c;
-  --card-light: #fffdf8; --card-dark: #1d1913;
-  --line-light: #e0d8c9; --line-dark: #352e24;
-  --accent-light: #a34a1c; --accent-dark: #e5a05d;
-  --accent-ink-light: #fff8f2; --accent-ink-dark: #1a1206;
-  --bg: var(--bg-light); --ink: var(--ink-light); --muted: var(--muted-light);
-  --card: var(--card-light); --line: var(--line-light);
-  --accent: var(--accent-light); --accent-ink: var(--accent-ink-light);
-  color-scheme: light dark;
+  --bg-light: #1e2a35; --bg-dark: #1e2a35;
+  --ink-light: #e8eef3; --ink-dark: #e8eef3;
+  --muted-light: #b0bac4; --muted-dark: #b0bac4;
+  --card-light: #212d3a; --card-dark: #212d3a;
+  --line-light: rgba(79, 195, 247, 0.2); --line-dark: rgba(79, 195, 247, 0.2);
+  --accent-light: #4fc3f7; --accent-dark: #4fc3f7;
+  --accent-ink-light: #10222e; --accent-ink-dark: #10222e;
+  --bg: #1e2a35; --ink: #e8eef3; --muted: #b0bac4;
+  --card: #212d3a; --line: rgba(79, 195, 247, 0.2);
+  --accent: #4fc3f7; --accent-ink: #10222e;
+  color-scheme: dark;
   accent-color: var(--accent);
   scrollbar-color: var(--muted) var(--bg);
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: var(--bg-dark); --ink: var(--ink-dark); --muted: var(--muted-dark);
-    --card: var(--card-dark); --line: var(--line-dark);
-    --accent: var(--accent-dark); --accent-ink: var(--accent-ink-dark);
-  }
-}
-@supports (color: light-dark(#000, #fff)) {
-  :root {
-    --bg: light-dark(var(--bg-light), var(--bg-dark));
-    --ink: light-dark(var(--ink-light), var(--ink-dark));
-    --muted: light-dark(var(--muted-light), var(--muted-dark));
-    --card: light-dark(var(--card-light), var(--card-dark));
-    --line: light-dark(var(--line-light), var(--line-dark));
-    --accent: light-dark(var(--accent-light), var(--accent-dark));
-    --accent-ink: light-dark(var(--accent-ink-light), var(--accent-ink-dark));
-  }
 }
 
 * { box-sizing: border-box; }
@@ -47,7 +29,7 @@ img { display: block; max-inline-size: 100%; block-size: auto; }
 a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { text-decoration-thickness: 2px; }
 h1, h2, h3 { line-height: 1.1; letter-spacing: -0.02em; margin: 0; }
-h1, .display { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 600; }
+h1, .display { font-weight: 700; }
 p { margin: 0; }
 
 .skip {
@@ -65,10 +47,9 @@ p { margin: 0; }
   border-block-end: 1px solid var(--line);
 }
 .brand {
-  font-family: "Iowan Old Style", Georgia, serif; font-size: 1.35rem; font-weight: 700;
-  color: var(--ink); text-decoration: none; letter-spacing: 0.02em;
+  display: inline-flex; align-items: center; text-decoration: none;
 }
-.brand span { color: var(--accent); }
+.brand-logo { block-size: 34px; inline-size: auto; }
 .site-head nav { display: flex; gap: clamp(0.75rem, 2vw, 1.6rem); flex-wrap: wrap; }
 .site-head nav a { color: var(--ink); text-decoration: none; font-size: 0.92rem; opacity: 0.85; }
 .site-head nav a:hover { opacity: 1; text-decoration: underline; text-decoration-color: var(--accent); }
@@ -165,8 +146,8 @@ section { padding-inline: clamp(1rem, 4vw, 2.5rem); }
 .process li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.2rem 1.3rem; counter-increment: step; }
 .process li::before {
   content: counter(step, decimal-leading-zero);
-  display: block; font-family: "Iowan Old Style", Georgia, serif;
-  font-size: 1.6rem; color: var(--accent); margin-block-end: 0.4rem;
+  display: block;
+  font-size: 1.6rem; font-weight: 700; color: var(--accent); margin-block-end: 0.4rem;
 }
 .process h3 { font-size: 1rem; }
 .process li p { color: var(--muted); font-size: 0.88rem; margin-block-start: 0.4rem; }
