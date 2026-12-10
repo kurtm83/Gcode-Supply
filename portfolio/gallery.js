@@ -1169,11 +1169,6 @@ const GALLERY = {
    "img": "assets/gal/phm-3.jpg",
    "w": 1600,
    "h": 988
-  },
-  {
-   "img": "assets/gal/phm-4.jpg",
-   "w": 1600,
-   "h": 1053
   }
  ],
  "dundun": [
