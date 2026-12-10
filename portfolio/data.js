@@ -32,7 +32,7 @@ const PROJECTS = [
   //   img: "assets/disney.jpg", w: 1200, h: 777, alt: "Artist rendering of the Joyful Sweets sweet shop interior with the memory orb wall" },
   // },
   { id: "hermes", cat: "retail", title: "Hermès Ice Cream Bench", meta: "Retail · Fixture design & fabrication",
-    desc: "Designed and documented a luxury retail ice cream bench for Hermès: Rhino modeling, construction details, and fabrication files — parts cut by 2.5D milling on a 3-axis CNC, with Grasshopper driving the slicing and nesting.",
+    desc: "Designed and documented a luxury retail ice cream bench for Hermès: Rhino modeling, construction details, and fabrication files — 2-inch foam sheets cut by 2.5D milling on a 3-axis CNC, with Grasshopper driving the slicing and nesting.",
     goal: "A premium fixture with fabrication-grade detailing.",
     skills: ["Retail Design", "Furniture Design", "Rhinoceros 3D", "CAD", "Technical Drawing"],
     img: "assets/hermes-hero.jpg", w: 2400, h: 1800, alt: "Hermès ice cream bench — fully assembled, patched and painted, photographed in the shop" },
