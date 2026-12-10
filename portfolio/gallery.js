@@ -1078,16 +1078,6 @@ const GALLERY = {
    "img": "assets/gal/last-1.jpg",
    "w": 874,
    "h": 536
-  },
-  {
-   "img": "assets/gal/last-2.jpg",
-   "w": 1870,
-   "h": 1210
-  },
-  {
-   "img": "assets/gal/last-3.jpg",
-   "w": 874,
-   "h": 536
   }
  ],
  "frog": [
